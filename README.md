@@ -21,6 +21,7 @@ git clone https://github.com
 
 PORT=''el nuemro del puerto
 API_KEY='la apikey de xxxx'
+URI = URI de xxxx
 
 ```
 4. Arranca el servidor en modo desarrollo:
